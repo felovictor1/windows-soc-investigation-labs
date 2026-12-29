@@ -1,0 +1,10 @@
+﻿
+
+Name        : SOC-Lab-Test
+Enabled     : True
+Description : Temporary SOC investigation test account
+LastLogon   : 
+
+
+
+

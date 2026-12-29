@@ -1,0 +1,345 @@
+﻿=== ALL SYSMON EVENT 1 (powershell.exe, 15:00+) ===
+
+
+TimeCreated : 12/29/2026 3:04:34 PM
+Id          : 1
+Message     : Process Create:
+              RuleName: -
+              UtcTime: 2026-12-29 13:04:34.835
+              ProcessGuid: {a0cab7ca-afe2-6b33-e104-000000002100}
+              ProcessId: 13604
+              Image: C:\Windows\System32\auditpol.exe
+              FileVersion: 10.0.26100.3037 (WinBuild.160101.0800)
+              Description: Audit Policy Program
+              Product: Microsoft® Windows® Operating System
+              Company: Microsoft Corporation
+              OriginalFileName: AUDITPOL.EXE
+              CommandLine: "C:\Windows\system32\auditpol.exe" /get /category:*
+              CurrentDirectory: C:\SOC-Lab\
+              User: WIN11-LAB-01\LabUser
+              LogonGuid: {a0cab7ca-a021-6b33-ed41-030000000000}
+              LogonId: 0x341ED
+              TerminalSessionId: 1
+              IntegrityLevel: High
+              Hashes: MD5=0CB01A07EBCBBEDC392F719668941AF4,SHA256=F78A48ACC9B61F4086B74F54DC8F4E8D0139745C4004AF6C98603
+              486D8D210D5,IMPHASH=FA2CFAB845A1096FB0F05EE99677BDD0
+              ParentProcessGuid: {a0cab7ca-acfb-6b33-8404-000000002100}
+              ParentProcessId: 2476
+              ParentImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              ParentCommandLine: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" 
+              ParentUser: WIN11-LAB-01\LabUser
+
+TimeCreated : 12/29/2026 3:04:34 PM
+Id          : 1
+Message     : Process Create:
+              RuleName: -
+              UtcTime: 2026-12-29 13:04:34.787
+              ProcessGuid: {a0cab7ca-afe2-6b33-e004-000000002100}
+              ProcessId: 22660
+              Image: C:\Windows\System32\auditpol.exe
+              FileVersion: 10.0.26100.3037 (WinBuild.160101.0800)
+              Description: Audit Policy Program
+              Product: Microsoft® Windows® Operating System
+              Company: Microsoft Corporation
+              OriginalFileName: AUDITPOL.EXE
+              CommandLine: "C:\Windows\system32\auditpol.exe" /set "/subcategory:Process Creation" /success:enable
+              CurrentDirectory: C:\SOC-Lab\
+              User: WIN11-LAB-01\LabUser
+              LogonGuid: {a0cab7ca-a021-6b33-ed41-030000000000}
+              LogonId: 0x341ED
+              TerminalSessionId: 1
+              IntegrityLevel: High
+              Hashes: MD5=0CB01A07EBCBBEDC392F719668941AF4,SHA256=F78A48ACC9B61F4086B74F54DC8F4E8D0139745C4004AF6C98603
+              486D8D210D5,IMPHASH=FA2CFAB845A1096FB0F05EE99677BDD0
+              ParentProcessGuid: {a0cab7ca-acfb-6b33-8404-000000002100}
+              ParentProcessId: 2476
+              ParentImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              ParentCommandLine: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" 
+              ParentUser: WIN11-LAB-01\LabUser
+
+TimeCreated : 12/29/2026 3:04:34 PM
+Id          : 1
+Message     : Process Create:
+              RuleName: -
+              UtcTime: 2026-12-29 13:04:34.742
+              ProcessGuid: {a0cab7ca-afe2-6b33-df04-000000002100}
+              ProcessId: 24108
+              Image: C:\Windows\System32\auditpol.exe
+              FileVersion: 10.0.26100.3037 (WinBuild.160101.0800)
+              Description: Audit Policy Program
+              Product: Microsoft® Windows® Operating System
+              Company: Microsoft Corporation
+              OriginalFileName: AUDITPOL.EXE
+              CommandLine: "C:\Windows\system32\auditpol.exe" /set /subcategory:Logon /success:enable /failure:enable
+              CurrentDirectory: C:\SOC-Lab\
+              User: WIN11-LAB-01\LabUser
+              LogonGuid: {a0cab7ca-a021-6b33-ed41-030000000000}
+              LogonId: 0x341ED
+              TerminalSessionId: 1
+              IntegrityLevel: High
+              Hashes: MD5=0CB01A07EBCBBEDC392F719668941AF4,SHA256=F78A48ACC9B61F4086B74F54DC8F4E8D0139745C4004AF6C98603
+              486D8D210D5,IMPHASH=FA2CFAB845A1096FB0F05EE99677BDD0
+              ParentProcessGuid: {a0cab7ca-acfb-6b33-8404-000000002100}
+              ParentProcessId: 2476
+              ParentImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              ParentCommandLine: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" 
+              ParentUser: WIN11-LAB-01\LabUser
+
+TimeCreated : 12/29/2026 3:04:34 PM
+Id          : 1
+Message     : Process Create:
+              RuleName: -
+              UtcTime: 2026-12-29 13:04:34.644
+              ProcessGuid: {a0cab7ca-afe2-6b33-de04-000000002100}
+              ProcessId: 23496
+              Image: C:\Windows\System32\w32tm.exe
+              FileVersion: 10.0.26100.9818 (WinBuild.160101.0800)
+              Description: Windows Time Service Diagnostic Tool
+              Product: Microsoft® Windows® Operating System
+              Company: Microsoft Corporation
+              OriginalFileName: w32time.dll
+              CommandLine: "C:\Windows\system32\w32tm.exe" /query /status
+              CurrentDirectory: C:\SOC-Lab\
+              User: WIN11-LAB-01\LabUser
+              LogonGuid: {a0cab7ca-a021-6b33-ed41-030000000000}
+              LogonId: 0x341ED
+              TerminalSessionId: 1
+              IntegrityLevel: High
+              Hashes: MD5=09B8846E44C3F4AF4F6C723A1CADD6D1,SHA256=E81BCC55D0ED5D744B2F23417E9B2706E17A1C02A340503887679
+              F54005570E5,IMPHASH=21CA5C690D709B36F6DD6EA5D960DE5F
+              ParentProcessGuid: {a0cab7ca-acfb-6b33-8404-000000002100}
+              ParentProcessId: 2476
+              ParentImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              ParentCommandLine: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" 
+              ParentUser: WIN11-LAB-01\LabUser
+
+TimeCreated : 12/29/2026 3:02:39 PM
+Id          : 1
+Message     : Process Create:
+              RuleName: -
+              UtcTime: 2026-12-29 13:02:39.299
+              ProcessGuid: {a0cab7ca-af6f-6b33-c104-000000002100}
+              ProcessId: 25628
+              Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              FileVersion: 10.0.26100.10068 (WinBuild.160101.0800)
+              Description: Windows PowerShell 5.1
+              Product: Microsoft® Windows® Operating System
+              Company: Microsoft Corporation
+              OriginalFileName: PowerShell.EXE
+              CommandLine: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -Command Get-Date
+              CurrentDirectory: C:\SOC-Lab\
+              User: WIN11-LAB-01\LabUser
+              LogonGuid: {a0cab7ca-a021-6b33-ed41-030000000000}
+              LogonId: 0x341ED
+              TerminalSessionId: 1
+              IntegrityLevel: High
+              Hashes: MD5=BA0CEF241823EF6E909AC4FA9C7C9C65,SHA256=95CE2ACBC6CD9D7F4A22759D39A8D40FC2A53CEEECF068EF85684
+              9F0D2076961,IMPHASH=D13BDC01ABFF6F56AD7B49B3F47C0DE2
+              ParentProcessGuid: {a0cab7ca-acfb-6b33-8404-000000002100}
+              ParentProcessId: 2476
+              ParentImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              ParentCommandLine: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" 
+              ParentUser: WIN11-LAB-01\LabUser
+
+TimeCreated : 12/29/2026 3:02:39 PM
+Id          : 1
+Message     : Process Create:
+              RuleName: -
+              UtcTime: 2026-12-29 13:02:39.249
+              ProcessGuid: {a0cab7ca-af6f-6b33-c004-000000002100}
+              ProcessId: 26952
+              Image: C:\Windows\System32\cmd.exe
+              FileVersion: 10.0.26100.9818 (WinBuild.160101.0800)
+              Description: Windows Command Processor
+              Product: Microsoft® Windows® Operating System
+              Company: Microsoft Corporation
+              OriginalFileName: Cmd.Exe
+              CommandLine: "C:\Windows\system32\cmd.exe" /c "echo SOC-LAB-BASELINE"
+              CurrentDirectory: C:\SOC-Lab\
+              User: WIN11-LAB-01\LabUser
+              LogonGuid: {a0cab7ca-a021-6b33-ed41-030000000000}
+              LogonId: 0x341ED
+              TerminalSessionId: 1
+              IntegrityLevel: High
+              Hashes: MD5=D538ABD9A1FAA0808F1C7C9B4DE9A5FA,SHA256=CCD79A7568EA9240CCD6FE124807B9D3E4DBC3A4CF92954299AC3
+              029F4A91D02,IMPHASH=B0F049C014592B156EB1FA857E99CEB9
+              ParentProcessGuid: {a0cab7ca-acfb-6b33-8404-000000002100}
+              ParentProcessId: 2476
+              ParentImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              ParentCommandLine: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" 
+              ParentUser: WIN11-LAB-01\LabUser
+
+TimeCreated : 12/29/2026 3:02:39 PM
+Id          : 1
+Message     : Process Create:
+              RuleName: -
+              UtcTime: 2026-12-29 13:02:39.164
+              ProcessGuid: {a0cab7ca-af6f-6b33-bf04-000000002100}
+              ProcessId: 22660
+              Image: C:\Windows\System32\whoami.exe
+              FileVersion: 10.0.26100.1882 (WinBuild.160101.0800)
+              Description: whoami - displays logged on user information
+              Product: Microsoft® Windows® Operating System
+              Company: Microsoft Corporation
+              OriginalFileName: whoami.exe
+              CommandLine: "C:\Windows\system32\whoami.exe" /all
+              CurrentDirectory: C:\SOC-Lab\
+              User: WIN11-LAB-01\LabUser
+              LogonGuid: {a0cab7ca-a021-6b33-ed41-030000000000}
+              LogonId: 0x341ED
+              TerminalSessionId: 1
+              IntegrityLevel: High
+              Hashes: MD5=956692DADC5B2CEB46E9219F7A5BEFFA,SHA256=23240EF9F8B0A9A324110B1C2331DE31DC1B0E08F5359CB707E51
+              A939AF56CD3,IMPHASH=E4464BCD92DF7AC69CCD074CB9C0EFED
+              ParentProcessGuid: {a0cab7ca-acfb-6b33-8404-000000002100}
+              ParentProcessId: 2476
+              ParentImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              ParentCommandLine: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" 
+              ParentUser: WIN11-LAB-01\LabUser
+
+TimeCreated : 12/29/2026 3:02:39 PM
+Id          : 1
+Message     : Process Create:
+              RuleName: -
+              UtcTime: 2026-12-29 13:02:39.008
+              ProcessGuid: {a0cab7ca-af6f-6b33-be04-000000002100}
+              ProcessId: 24108
+              Image: C:\Windows\System32\auditpol.exe
+              FileVersion: 10.0.26100.3037 (WinBuild.160101.0800)
+              Description: Audit Policy Program
+              Product: Microsoft® Windows® Operating System
+              Company: Microsoft Corporation
+              OriginalFileName: AUDITPOL.EXE
+              CommandLine: "C:\Windows\system32\auditpol.exe" /get /category:*
+              CurrentDirectory: C:\SOC-Lab\
+              User: WIN11-LAB-01\LabUser
+              LogonGuid: {a0cab7ca-a021-6b33-ed41-030000000000}
+              LogonId: 0x341ED
+              TerminalSessionId: 1
+              IntegrityLevel: High
+              Hashes: MD5=0CB01A07EBCBBEDC392F719668941AF4,SHA256=F78A48ACC9B61F4086B74F54DC8F4E8D0139745C4004AF6C98603
+              486D8D210D5,IMPHASH=FA2CFAB845A1096FB0F05EE99677BDD0
+              ParentProcessGuid: {a0cab7ca-acfb-6b33-8404-000000002100}
+              ParentProcessId: 2476
+              ParentImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              ParentCommandLine: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" 
+              ParentUser: WIN11-LAB-01\LabUser
+
+TimeCreated : 12/29/2026 3:02:38 PM
+Id          : 1
+Message     : Process Create:
+              RuleName: -
+              UtcTime: 2026-12-29 13:02:38.948
+              ProcessGuid: {a0cab7ca-af6e-6b33-bd04-000000002100}
+              ProcessId: 25636
+              Image: C:\Windows\System32\auditpol.exe
+              FileVersion: 10.0.26100.3037 (WinBuild.160101.0800)
+              Description: Audit Policy Program
+              Product: Microsoft® Windows® Operating System
+              Company: Microsoft Corporation
+              OriginalFileName: AUDITPOL.EXE
+              CommandLine: "C:\Windows\system32\auditpol.exe" /set "/subcategory:Process Creation" /success:enable
+              CurrentDirectory: C:\SOC-Lab\
+              User: WIN11-LAB-01\LabUser
+              LogonGuid: {a0cab7ca-a021-6b33-ed41-030000000000}
+              LogonId: 0x341ED
+              TerminalSessionId: 1
+              IntegrityLevel: High
+              Hashes: MD5=0CB01A07EBCBBEDC392F719668941AF4,SHA256=F78A48ACC9B61F4086B74F54DC8F4E8D0139745C4004AF6C98603
+              486D8D210D5,IMPHASH=FA2CFAB845A1096FB0F05EE99677BDD0
+              ParentProcessGuid: {a0cab7ca-acfb-6b33-8404-000000002100}
+              ParentProcessId: 2476
+              ParentImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              ParentCommandLine: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" 
+              ParentUser: WIN11-LAB-01\LabUser
+
+TimeCreated : 12/29/2026 3:02:38 PM
+Id          : 1
+Message     : Process Create:
+              RuleName: -
+              UtcTime: 2026-12-29 13:02:38.905
+              ProcessGuid: {a0cab7ca-af6e-6b33-bc04-000000002100}
+              ProcessId: 21924
+              Image: C:\Windows\System32\auditpol.exe
+              FileVersion: 10.0.26100.3037 (WinBuild.160101.0800)
+              Description: Audit Policy Program
+              Product: Microsoft® Windows® Operating System
+              Company: Microsoft Corporation
+              OriginalFileName: AUDITPOL.EXE
+              CommandLine: "C:\Windows\system32\auditpol.exe" /set /subcategory:Logon /success:enable /failure:enable
+              CurrentDirectory: C:\SOC-Lab\
+              User: WIN11-LAB-01\LabUser
+              LogonGuid: {a0cab7ca-a021-6b33-ed41-030000000000}
+              LogonId: 0x341ED
+              TerminalSessionId: 1
+              IntegrityLevel: High
+              Hashes: MD5=0CB01A07EBCBBEDC392F719668941AF4,SHA256=F78A48ACC9B61F4086B74F54DC8F4E8D0139745C4004AF6C98603
+              486D8D210D5,IMPHASH=FA2CFAB845A1096FB0F05EE99677BDD0
+              ParentProcessGuid: {a0cab7ca-acfb-6b33-8404-000000002100}
+              ParentProcessId: 2476
+              ParentImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              ParentCommandLine: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" 
+              ParentUser: WIN11-LAB-01\LabUser
+
+TimeCreated : 12/29/2026 3:02:38 PM
+Id          : 1
+Message     : Process Create:
+              RuleName: -
+              UtcTime: 2026-12-29 13:02:38.848
+              ProcessGuid: {a0cab7ca-af6e-6b33-bb04-000000002100}
+              ProcessId: 13604
+              Image: C:\Windows\System32\auditpol.exe
+              FileVersion: 10.0.26100.3037 (WinBuild.160101.0800)
+              Description: Audit Policy Program
+              Product: Microsoft® Windows® Operating System
+              Company: Microsoft Corporation
+              OriginalFileName: AUDITPOL.EXE
+              CommandLine: "C:\Windows\system32\auditpol.exe" /get /category:*
+              CurrentDirectory: C:\SOC-Lab\
+              User: WIN11-LAB-01\LabUser
+              LogonGuid: {a0cab7ca-a021-6b33-ed41-030000000000}
+              LogonId: 0x341ED
+              TerminalSessionId: 1
+              IntegrityLevel: High
+              Hashes: MD5=0CB01A07EBCBBEDC392F719668941AF4,SHA256=F78A48ACC9B61F4086B74F54DC8F4E8D0139745C4004AF6C98603
+              486D8D210D5,IMPHASH=FA2CFAB845A1096FB0F05EE99677BDD0
+              ParentProcessGuid: {a0cab7ca-acfb-6b33-8404-000000002100}
+              ParentProcessId: 2476
+              ParentImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              ParentCommandLine: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" 
+              ParentUser: WIN11-LAB-01\LabUser
+
+TimeCreated : 12/29/2026 3:02:38 PM
+Id          : 1
+Message     : Process Create:
+              RuleName: -
+              UtcTime: 2026-12-29 13:02:38.749
+              ProcessGuid: {a0cab7ca-af6e-6b33-ba04-000000002100}
+              ProcessId: 18800
+              Image: C:\Windows\System32\w32tm.exe
+              FileVersion: 10.0.26100.9818 (WinBuild.160101.0800)
+              Description: Windows Time Service Diagnostic Tool
+              Product: Microsoft® Windows® Operating System
+              Company: Microsoft Corporation
+              OriginalFileName: w32time.dll
+              CommandLine: "C:\Windows\system32\w32tm.exe" /query /status
+              CurrentDirectory: C:\SOC-Lab\
+              User: WIN11-LAB-01\LabUser
+              LogonGuid: {a0cab7ca-a021-6b33-ed41-030000000000}
+              LogonId: 0x341ED
+              TerminalSessionId: 1
+              IntegrityLevel: High
+              Hashes: MD5=09B8846E44C3F4AF4F6C723A1CADD6D1,SHA256=E81BCC55D0ED5D744B2F23417E9B2706E17A1C02A340503887679
+              F54005570E5,IMPHASH=21CA5C690D709B36F6DD6EA5D960DE5F
+              ParentProcessGuid: {a0cab7ca-acfb-6b33-8404-000000002100}
+              ParentProcessId: 2476
+              ParentImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              ParentCommandLine: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" 
+              ParentUser: WIN11-LAB-01\LabUser
+
+
+
+
+=== SIMULATION-TIME.TXT ===
+2026-12-29T15:04:53.4814984+02:00
+

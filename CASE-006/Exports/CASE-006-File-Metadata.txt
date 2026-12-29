@@ -1,0 +1,76 @@
+﻿=== STAGE 1: INITIAL FILE ===
+
+
+Name             : soc-lab-original.txt
+FullName         : C:\SOC-Lab\Cases\CASE-006\Artifacts\soc-lab-original.txt
+Length           : 36
+CreationTimeUtc  : 12/29/2026 1:57:28 PM
+LastWriteTimeUtc : 12/29/2026 1:57:28 PM
+
+
+
+
+
+Algorithm : SHA256
+Hash      : E2D18E3A17CA6401566D07CDFDFDE003543910DBD759C13B64BD1215E8E6DC0B
+Path      : C:\SOC-Lab\Cases\CASE-006\Artifacts\soc-lab-original.txt
+
+
+
+
+
+Status            : UnknownError
+StatusMessage     : The form specified for the subject is not one supported or known by the specified trust provider
+SignerCertificate : 
+
+
+
+
+=== STAGE 2: AFTER MODIFICATION ===
+
+
+Name             : soc-lab-original.txt
+FullName         : C:\SOC-Lab\Cases\CASE-006\Artifacts\soc-lab-original.txt
+Length           : 86
+CreationTimeUtc  : 12/29/2026 1:57:28 PM
+LastWriteTimeUtc : 12/29/2026 1:57:30 PM
+
+
+
+
+
+Algorithm : SHA256
+Hash      : 0FE65BE93DF5985C7E280E4E24BE91EBE81244C01C564D8D32807C8B9889BAC9
+Path      : C:\SOC-Lab\Cases\CASE-006\Artifacts\soc-lab-original.txt
+
+
+
+
+=== STAGE 3: AFTER RENAME & TIMESTOMP ===
+
+
+Name             : svchost-lab-test.txt
+FullName         : C:\SOC-Lab\Cases\CASE-006\Artifacts\svchost-lab-test.txt
+Length           : 86
+CreationTimeUtc  : 1/15/2022 6:30:00 AM
+LastWriteTimeUtc : 1/15/2022 6:30:00 AM
+
+
+
+
+
+Algorithm : SHA256
+Hash      : 0FE65BE93DF5985C7E280E4E24BE91EBE81244C01C564D8D32807C8B9889BAC9
+Path      : C:\SOC-Lab\Cases\CASE-006\Artifacts\svchost-lab-test.txt
+
+
+
+
+
+Status            : UnknownError
+StatusMessage     : The form specified for the subject is not one supported or known by the specified trust provider
+SignerCertificate : 
+
+
+
+

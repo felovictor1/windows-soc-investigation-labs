@@ -1,0 +1,10 @@
+﻿
+
+CsName             : WIN11-LAB-01
+WindowsProductName : Windows 10 Home Single Language
+WindowsVersion     : 2009
+OsBuildNumber      : 26300
+
+
+
+

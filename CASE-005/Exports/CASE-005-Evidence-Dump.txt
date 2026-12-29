@@ -1,0 +1,181 @@
+﻿
+=== 2. SYSMON EVENT ID 3 (NETWORK CONNECTIONS) ===
+
+
+TimeCreated : 12/29/2026 3:54:41 PM
+Id          : 3
+Message     : Network connection detected:
+              RuleName: -
+              UtcTime: 2026-12-29 13:54:39.350
+              ProcessGuid: {a0cab7ca-acfb-6b33-8404-000000002100}
+              ProcessId: 2476
+              Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              User: WIN11-LAB-01\LabUser
+              Protocol: tcp
+              Initiated: true
+              SourceIsIpv6: false
+              SourceIp: 10.0.0.15
+              SourceHostname: WIN11-LAB-01
+              SourcePort: 62798
+              SourcePortName: -
+              DestinationIsIpv6: false
+              DestinationIp: 104.20.23.154
+              DestinationHostname: -
+              DestinationPort: 443
+              DestinationPortName: https
+
+
+
+
+=== 3. SYSMON EVENT ID 1 (RECENT POWERSHELL) ===
+
+
+TimeCreated : 12/29/2026 3:54:47 PM
+Id          : 1
+Message     : Process Create:
+              RuleName: -
+              UtcTime: 2026-12-29 13:54:47.065
+              ProcessGuid: {a0cab7ca-bba7-6b33-ee06-000000002100}
+              ProcessId: 8684
+              Image: C:\Windows\System32\wevtutil.exe
+              FileVersion: 10.0.26100.9818 (WinBuild.160101.0800)
+              Description: Windows Event Log Utility
+              Product: Microsoft® Windows® Operating System
+              Company: Microsoft Corporation
+              OriginalFileName: wevtutil.exe
+              CommandLine: "C:\Windows\system32\wevtutil.exe" epl Security 
+              C:\SOC-Lab\Cases\CASE-005\Evidence\Original\Security.evtx /ow:true
+              CurrentDirectory: C:\SOC-Lab\
+              User: WIN11-LAB-01\LabUser
+              LogonGuid: {a0cab7ca-a021-6b33-ed41-030000000000}
+              LogonId: 0x341ED
+              TerminalSessionId: 1
+              IntegrityLevel: High
+              Hashes: MD5=5341324572D1464DFF9FEE9DDB739BB4,SHA256=ECA88A1B3C034553DA5CCC25AE81FBE3FFBF5A9CB8DD0390BECE4
+              7326F132164,IMPHASH=FFD131CC56801D723C2A27F4F49F3007
+              ParentProcessGuid: {a0cab7ca-acfb-6b33-8404-000000002100}
+              ParentProcessId: 2476
+              ParentImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              ParentCommandLine: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" 
+              ParentUser: WIN11-LAB-01\LabUser
+
+TimeCreated : 12/29/2026 3:54:44 PM
+Id          : 1
+Message     : Process Create:
+              RuleName: -
+              UtcTime: 2026-12-29 13:54:44.792
+              ProcessGuid: {a0cab7ca-bba4-6b33-ed06-000000002100}
+              ProcessId: 18144
+              Image: C:\Windows\System32\wevtutil.exe
+              FileVersion: 10.0.26100.9818 (WinBuild.160101.0800)
+              Description: Windows Event Log Utility
+              Product: Microsoft® Windows® Operating System
+              Company: Microsoft Corporation
+              OriginalFileName: wevtutil.exe
+              CommandLine: "C:\Windows\system32\wevtutil.exe" epl Microsoft-Windows-Sysmon/Operational 
+              C:\SOC-Lab\Cases\CASE-005\Evidence\Original\Sysmon.evtx /ow:true
+              CurrentDirectory: C:\SOC-Lab\
+              User: WIN11-LAB-01\LabUser
+              LogonGuid: {a0cab7ca-a021-6b33-ed41-030000000000}
+              LogonId: 0x341ED
+              TerminalSessionId: 1
+              IntegrityLevel: High
+              Hashes: MD5=5341324572D1464DFF9FEE9DDB739BB4,SHA256=ECA88A1B3C034553DA5CCC25AE81FBE3FFBF5A9CB8DD0390BECE4
+              7326F132164,IMPHASH=FFD131CC56801D723C2A27F4F49F3007
+              ParentProcessGuid: {a0cab7ca-acfb-6b33-8404-000000002100}
+              ParentProcessId: 2476
+              ParentImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              ParentCommandLine: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" 
+              ParentUser: WIN11-LAB-01\LabUser
+
+TimeCreated : 12/29/2026 3:52:14 PM
+Id          : 1
+Message     : Process Create:
+              RuleName: -
+              UtcTime: 2026-12-29 13:52:14.747
+              ProcessGuid: {a0cab7ca-bb0e-6b33-cc06-000000002100}
+              ProcessId: 27168
+              Image: C:\Program 
+              Files\WindowsApps\Microsoft.WindowsNotepad_11.2609.11.0_x64__8wekyb3d8bbwe\Notepad\Notepad.exe
+              FileVersion: -
+              Description: -
+              Product: -
+              Company: -
+              OriginalFileName: -
+              CommandLine: "C:\Windows\system32\notepad.exe" 
+              C:\SOC-Lab\Cases\CASE-004\Exports\CASE-004-Evidence-Dump.txt
+              CurrentDirectory: C:\SOC-Lab\
+              User: WIN11-LAB-01\LabUser
+              LogonGuid: {a0cab7ca-a021-6b33-ed41-030000000000}
+              LogonId: 0x341ED
+              TerminalSessionId: 1
+              IntegrityLevel: High
+              Hashes: MD5=A30943E4AE325E084793E580A6ED0552,SHA256=9E72114B5CC0A587CEA8A8336F15B17FE321BD026FB96A12AA6AC
+              4AB6F52065C,IMPHASH=291277373F6983EE05FFF2D2E7FD7868
+              ParentProcessGuid: {a0cab7ca-acfb-6b33-8404-000000002100}
+              ParentProcessId: 2476
+              ParentImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              ParentCommandLine: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" 
+              ParentUser: WIN11-LAB-01\LabUser
+
+TimeCreated : 12/29/2026 3:51:54 PM
+Id          : 1
+Message     : Process Create:
+              RuleName: -
+              UtcTime: 2026-12-29 13:51:54.617
+              ProcessGuid: {a0cab7ca-bafa-6b33-cb06-000000002100}
+              ProcessId: 5808
+              Image: C:\Windows\System32\wevtutil.exe
+              FileVersion: 10.0.26100.9818 (WinBuild.160101.0800)
+              Description: Windows Event Log Utility
+              Product: Microsoft® Windows® Operating System
+              Company: Microsoft Corporation
+              OriginalFileName: wevtutil.exe
+              CommandLine: "C:\Windows\system32\wevtutil.exe" epl Security 
+              C:\SOC-Lab\Cases\CASE-004\Evidence\Original\Security.evtx /ow:true
+              CurrentDirectory: C:\SOC-Lab\
+              User: WIN11-LAB-01\LabUser
+              LogonGuid: {a0cab7ca-a021-6b33-ed41-030000000000}
+              LogonId: 0x341ED
+              TerminalSessionId: 1
+              IntegrityLevel: High
+              Hashes: MD5=5341324572D1464DFF9FEE9DDB739BB4,SHA256=ECA88A1B3C034553DA5CCC25AE81FBE3FFBF5A9CB8DD0390BECE4
+              7326F132164,IMPHASH=FFD131CC56801D723C2A27F4F49F3007
+              ParentProcessGuid: {a0cab7ca-acfb-6b33-8404-000000002100}
+              ParentProcessId: 2476
+              ParentImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              ParentCommandLine: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" 
+              ParentUser: WIN11-LAB-01\LabUser
+
+TimeCreated : 12/29/2026 3:51:52 PM
+Id          : 1
+Message     : Process Create:
+              RuleName: -
+              UtcTime: 2026-12-29 13:51:52.362
+              ProcessGuid: {a0cab7ca-baf8-6b33-ca06-000000002100}
+              ProcessId: 6148
+              Image: C:\Windows\System32\wevtutil.exe
+              FileVersion: 10.0.26100.9818 (WinBuild.160101.0800)
+              Description: Windows Event Log Utility
+              Product: Microsoft® Windows® Operating System
+              Company: Microsoft Corporation
+              OriginalFileName: wevtutil.exe
+              CommandLine: "C:\Windows\system32\wevtutil.exe" epl Microsoft-Windows-Sysmon/Operational 
+              C:\SOC-Lab\Cases\CASE-004\Evidence\Original\Sysmon.evtx /ow:true
+              CurrentDirectory: C:\SOC-Lab\
+              User: WIN11-LAB-01\LabUser
+              LogonGuid: {a0cab7ca-a021-6b33-ed41-030000000000}
+              LogonId: 0x341ED
+              TerminalSessionId: 1
+              IntegrityLevel: High
+              Hashes: MD5=5341324572D1464DFF9FEE9DDB739BB4,SHA256=ECA88A1B3C034553DA5CCC25AE81FBE3FFBF5A9CB8DD0390BECE4
+              7326F132164,IMPHASH=FFD131CC56801D723C2A27F4F49F3007
+              ParentProcessGuid: {a0cab7ca-acfb-6b33-8404-000000002100}
+              ParentProcessId: 2476
+              ParentImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              ParentCommandLine: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" 
+              ParentUser: WIN11-LAB-01\LabUser
+
+
+
+

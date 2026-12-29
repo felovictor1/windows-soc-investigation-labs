@@ -1,0 +1,2 @@
+﻿Write-Output "SOC-LAB benign test"
+

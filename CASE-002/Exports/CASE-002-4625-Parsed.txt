@@ -1,0 +1,53 @@
+﻿
+
+TimeCreated       : 2026-12-29 15:36:43.880
+UtcTime           : 2026-12-29 13:36:43.880
+EventId           : 4625
+TargetAccount     : WIN11-LAB-01\SOC-Lab-Test
+SubjectAccount    : WIN11-LAB-01\LabUser
+LogonType         : 2
+Status            : 0xc000006d
+SubStatus         : 0xc000006a
+FailureReason     : %%2313
+WorkstationName   : WIN11-LAB-01
+IpAddress         : ::1
+IpPort            : 0
+CallerProcessName : C:\Windows\System32\svchost.exe
+AuthPackage       : Negotiate
+LogonProcess      : seclogo
+
+TimeCreated       : 2026-12-29 15:36:41.862
+UtcTime           : 2026-12-29 13:36:41.862
+EventId           : 4625
+TargetAccount     : WIN11-LAB-01\SOC-Lab-Test
+SubjectAccount    : WIN11-LAB-01\LabUser
+LogonType         : 2
+Status            : 0xc000006d
+SubStatus         : 0xc000006a
+FailureReason     : %%2313
+WorkstationName   : WIN11-LAB-01
+IpAddress         : ::1
+IpPort            : 0
+CallerProcessName : C:\Windows\System32\svchost.exe
+AuthPackage       : Negotiate
+LogonProcess      : seclogo
+
+TimeCreated       : 2026-12-29 15:36:39.827
+UtcTime           : 2026-12-29 13:36:39.827
+EventId           : 4625
+TargetAccount     : WIN11-LAB-01\SOC-Lab-Test
+SubjectAccount    : WIN11-LAB-01\LabUser
+LogonType         : 2
+Status            : 0xc000006d
+SubStatus         : 0xc000006a
+FailureReason     : %%2313
+WorkstationName   : WIN11-LAB-01
+IpAddress         : ::1
+IpPort            : 0
+CallerProcessName : C:\Windows\System32\svchost.exe
+AuthPackage       : Negotiate
+LogonProcess      : seclogo
+
+
+
+

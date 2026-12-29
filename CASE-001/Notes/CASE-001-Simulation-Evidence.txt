@@ -1,0 +1,106 @@
+﻿=== 1. HAYABUSA ALERTS (2026-12-29 15:00+) ===
+
+
+Timestamp : 2026-12-29 15:03:11.063 +02:00
+Level     : med
+RuleTitle : File Created (Sysmon Alert)
+EventID   : 11
+Channel   : Sysmon
+Details   : Rule: T1053 ¦ Path: C:\Windows\System32\Tasks\SoftLanding\S-1-5-21-XXXXXXXXXX-XXXXXXXXXX-XXXXXXXXXX-1001\So
+            ftLandingTriggerTask-128000000001615609-render-{288693f0-a375-4b87-94ba-6e0a43b77e7b} ¦ Proc: 
+            C:\WINDOWS\system32\svchost.exe ¦ PID: 2588 ¦ PGUID: A0CAB7CA-A020-6B33-2500-000000002100
+
+Timestamp : 2026-12-29 15:03:11.082 +02:00
+Level     : med
+RuleTitle : File Created (Sysmon Alert)
+EventID   : 11
+Channel   : Sysmon
+Details   : Rule: T1053 ¦ Path: C:\Windows\System32\Tasks\SoftLanding\S-1-5-21-XXXXXXXXXX-XXXXXXXXXX-XXXXXXXXXX-1001\So
+            ftLandingRefreshForExpirationTask-{1380667f-06d1-425a-8832-baf2c079329b} ¦ Proc: 
+            C:\WINDOWS\system32\svchost.exe ¦ PID: 2588 ¦ PGUID: A0CAB7CA-A020-6B33-2500-000000002100
+
+Timestamp : 2026-12-29 15:03:11.122 +02:00
+Level     : med
+RuleTitle : File Created (Sysmon Alert)
+EventID   : 11
+Channel   : Sysmon
+Details   : Rule: T1053 ¦ Path: C:\Windows\System32\Tasks\SoftLanding\S-1-5-21-XXXXXXXXXX-XXXXXXXXXX-XXXXXXXXXX-1001\So
+            ftLandingDeferralTask-{69ffd7a8-b858-4f63-b479-5374014630e3} ¦ Proc: C:\WINDOWS\system32\svchost.exe ¦ 
+            PID: 2588 ¦ PGUID: A0CAB7CA-A020-6B33-2500-000000002100
+
+Timestamp : 2026-12-29 15:03:11.342 +02:00
+Level     : med
+RuleTitle : File Created (Sysmon Alert)
+EventID   : 11
+Channel   : Sysmon
+Details   : Rule: T1053 ¦ Path: C:\Windows\System32\Tasks\SoftLanding\S-1-5-21-XXXXXXXXXX-XXXXXXXXXX-XXXXXXXXXX-1001\Ac
+            tionCenterTriggerTask-128000000001627409-render-{81d21b4e-1dfd-478e-ae79-2dd27ebb3508} ¦ Proc: 
+            C:\WINDOWS\system32\svchost.exe ¦ PID: 2588 ¦ PGUID: A0CAB7CA-A020-6B33-2500-000000002100
+
+Timestamp : 2026-12-29 15:03:11.357 +02:00
+Level     : med
+RuleTitle : File Created (Sysmon Alert)
+EventID   : 11
+Channel   : Sysmon
+Details   : Rule: T1053 ¦ Path: C:\Windows\System32\Tasks\SoftLanding\S-1-5-21-XXXXXXXXXX-XXXXXXXXXX-XXXXXXXXXX-1001\Ac
+            tionCenterRefreshForExpirationTask-{190463f6-58be-4373-bab8-7e784f22911c} ¦ Proc: 
+            C:\WINDOWS\system32\svchost.exe ¦ PID: 2588 ¦ PGUID: A0CAB7CA-A020-6B33-2500-000000002100
+
+Timestamp : 2026-12-29 15:03:11.384 +02:00
+Level     : med
+RuleTitle : File Created (Sysmon Alert)
+EventID   : 11
+Channel   : Sysmon
+Details   : Rule: T1053 ¦ Path: C:\Windows\System32\Tasks\SoftLanding\S-1-5-21-XXXXXXXXXX-XXXXXXXXXX-XXXXXXXXXX-1001\Ac
+            tionCenterDeferralTask-{cb8b27b8-e2bf-4528-8ab4-f749b4ae03e0} ¦ Proc: C:\WINDOWS\system32\svchost.exe ¦ 
+            PID: 2588 ¦ PGUID: A0CAB7CA-A020-6B33-2500-000000002100
+
+Timestamp : 2026-12-29 15:04:01.042 +02:00
+Level     : high
+RuleTitle : Proc Exec (Non-Exe Filetype)
+EventID   : 1
+Channel   : Sysmon
+Details   : Cmdline: C:\WINDOWS\System32\chcp.com 437 ¦ Proc: C:\Windows\System32\chcp.com ¦ User: NT AUTHORITY\SYSTEM 
+            ¦ ParentCmdline: "C:\WINDOWS\system32\cmd.exe" /C ""C:\Program 
+            Files\Intel\SUR\QUEENCREEK\x64\installer.bat" X T > "C:\Program 
+            Files\Intel\SUR\QUEENCREEK\x64\log_start.txt" 2>&1" ¦ LID: 0x3e7 ¦ LGUID: 
+            A0CAB7CA-A01E-6B33-E703-000000000000 ¦ PID: 7712 ¦ PGUID: A0CAB7CA-AFC1-6B33-D504-000000002100 ¦ 
+            ParentPID: 25148 ¦ ParentPGUID: A0CAB7CA-AFC0-6B33-D304-000000002100 ¦ Description: Change CodePage 
+            Utility ¦ Product: Microsoft® Windows® Operating System ¦ Company: Microsoft Corporation ¦ Hashes: MD5=0F49
+            3FBD2CEAB5F745722D528AB5F37B,SHA256=8D75E783F327F899A42927FC2927F0E3D1EC62C4CA1DC88DE04DD67DE9AE555D,IMPHAS
+            H=C93AF07577A42F365DB1BEDE9A35D5AC
+
+Timestamp : 2026-12-29 15:02:39.169 +02:00
+Level     : med
+RuleTitle : Enumerate All Information With Whoami.EXE
+EventID   : 1
+Channel   : Sysmon
+Details   : Cmdline: "C:\Windows\system32\whoami.exe" /all ¦ Proc: C:\Windows\System32\whoami.exe ¦ User: 
+            WIN11-LAB-01\LabUser ¦ ParentCmdline: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" ¦ LID: 
+            0x341ed ¦ LGUID: A0CAB7CA-A021-6B33-ED41-030000000000 ¦ PID: 22660 ¦ PGUID: 
+            A0CAB7CA-AF6F-6B33-BF04-000000002100 ¦ ParentPID: 2476 ¦ ParentPGUID: A0CAB7CA-ACFB-6B33-8404-000000002100 
+            ¦ Description: whoami - displays logged on user information ¦ Product: Microsoft® Windows® Operating 
+            System ¦ Company: Microsoft Corporation ¦ Hashes: MD5=956692DADC5B2CEB46E9219F7A5BEFFA,SHA256=23240EF9F8B0A
+            9A324110B1C2331DE31DC1B0E08F5359CB707E51A939AF56CD3,IMPHASH=E4464BCD92DF7AC69CCD074CB9C0EFED
+
+Timestamp : 2026-12-29 15:04:00.970 +02:00
+Level     : med
+RuleTitle : Elevated System Shell Spawned
+EventID   : 1
+Channel   : Sysmon
+Details   : Cmdline: "C:\WINDOWS\system32\cmd.exe" /C ""C:\Program Files\Intel\SUR\QUEENCREEK\x64\installer.bat" X T > 
+            "C:\Program Files\Intel\SUR\QUEENCREEK\x64\log_start.txt" 2>&1" ¦ Proc: C:\Windows\System32\cmd.exe ¦ 
+            User: NT AUTHORITY\SYSTEM ¦ ParentCmdline: "C:\Program Files\Intel\SUR\QUEENCREEK\SurSvc.exe" ¦ LID: 0x3e7 
+            ¦ LGUID: A0CAB7CA-A01E-6B33-E703-000000000000 ¦ PID: 25148 ¦ PGUID: A0CAB7CA-AFC0-6B33-D304-000000002100 ¦ 
+            ParentPID: 8160 ¦ ParentPGUID: A0CAB7CA-A02B-6B33-8200-000000002100 ¦ Description: Windows Command 
+            Processor ¦ Product: Microsoft® Windows® Operating System ¦ Company: Microsoft Corporation ¦ Hashes: MD5=D5
+            38ABD9A1FAA0808F1C7C9B4DE9A5FA,SHA256=CCD79A7568EA9240CCD6FE124807B9D3E4DBC3A4CF92954299AC3029F4A91D02,IMPH
+            ASH=B0F049C014592B156EB1FA857E99CEB9
+
+
+
+
+=== 2. SYSMON EVENT ID 1 (EncodedCommand) ===
+
+=== 3. POWERSHELL EVENT ID 4104 (SOC-LAB) ===
+

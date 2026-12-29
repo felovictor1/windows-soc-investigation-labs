@@ -1,0 +1,22 @@
+﻿
+
+Name                : Sysmon64
+RequiredServices    : {}
+CanPauseAndContinue : False
+CanShutdown         : False
+CanStop             : True
+DisplayName         : Sysmon64
+DependentServices   : {}
+MachineName         : .
+ServiceName         : Sysmon64
+ServicesDependedOn  : {}
+ServiceHandle       : SafeServiceHandle
+Status              : Running
+ServiceType         : Win32OwnProcess
+StartType           : Automatic
+Site                : 
+Container           : 
+
+
+
+

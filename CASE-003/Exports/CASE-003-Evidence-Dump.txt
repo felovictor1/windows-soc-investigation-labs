@@ -1,0 +1,213 @@
+﻿=== 1. SCHEDULED TASK EVENTS (SECURITY 4698 / 4699) ===
+
+
+TimeCreated : 12/29/2026 3:47:33 PM
+Id          : 4699
+Message     : A scheduled task was deleted.
+              
+              Subject:
+              	Security ID:		S-1-5-21-XXXXXXXXXX-XXXXXXXXXX-XXXXXXXXXX-1001
+              	Account Name:		Felo
+              	Account Domain:		WIN11-LAB-01
+              	Logon ID:		0x341ED
+              
+              Task Information:
+              	Task Name: 		\SOC-LAB-Notepad-Test
+              	Task Content: 		
+              
+              Other Information:
+              	ProcessCreationTime: 		9288674231451775
+              	ClientProcessId: 			8064
+              	ParentProcessId: 			1768
+              	FQDN: 		0
+              	
+
+TimeCreated : 12/29/2026 3:47:28 PM
+Id          : 4698
+Message     : A scheduled task was created.
+              
+              Subject:
+              	Security ID:		S-1-5-21-XXXXXXXXXX-XXXXXXXXXX-XXXXXXXXXX-1001
+              	Account Name:		Felo
+              	Account Domain:		WIN11-LAB-01
+              	Logon ID:		0x341ED
+              
+              Task Information:
+              	Task Name: 		\SOC-LAB-Notepad-Test
+              	Task Content: 		<?xml version="1.0" encoding="UTF-16"?>
+              <Task version="1.2" xmlns="http://schemas.microsoft.com/windows/2004/02/mit/task">
+                <RegistrationInfo>
+                  <Description>CASE-003 benign persistence test</Description>
+                  <URI>\SOC-LAB-Notepad-Test</URI>
+                </RegistrationInfo>
+                <Triggers />
+                <Settings>
+                  <MultipleInstancesPolicy>IgnoreNew</MultipleInstancesPolicy>
+                  <DisallowStartIfOnBatteries>true</DisallowStartIfOnBatteries>
+                  <StopIfGoingOnBatteries>true</StopIfGoingOnBatteries>
+                  <AllowHardTerminate>true</AllowHardTerminate>
+                  <StartWhenAvailable>false</StartWhenAvailable>
+                  <RunOnlyIfNetworkAvailable>false</RunOnlyIfNetworkAvailable>
+                  <IdleSettings>
+                    <Duration>PT10M</Duration>
+                    <WaitTimeout>PT1H</WaitTimeout>
+                    <StopOnIdleEnd>true</StopOnIdleEnd>
+                    <RestartOnIdle>false</RestartOnIdle>
+                  </IdleSettings>
+                  <AllowStartOnDemand>true</AllowStartOnDemand>
+                  <Enabled>true</Enabled>
+                  <Hidden>false</Hidden>
+                  <RunOnlyIfIdle>false</RunOnlyIfIdle>
+                  <WakeToRun>false</WakeToRun>
+                  <ExecutionTimeLimit>PT72H</ExecutionTimeLimit>
+                  <Priority>7</Priority>
+                </Settings>
+                <Actions Context="Author">
+                  <Exec>
+                    <Command>C:\Windows\System32\notepad.exe</Command>
+                  </Exec>
+                </Actions>
+                <Principals>
+                  <Principal id="Author">
+                    <UserId>WIN11-LAB-01\LabUser</UserId>
+                    <LogonType>InteractiveToken</LogonType>
+                    <RunLevel>LeastPrivilege</RunLevel>
+                  </Principal>
+                </Principals>
+              </Task>
+              
+              Other Information:
+              	ProcessCreationTime: 		9288674231451775
+              	ClientProcessId: 			8064
+              	ParentProcessId: 			1768
+              	FQDN: 		0
+              	
+
+
+
+
+=== 2. SYSMON REGISTRY EVENTS (12, 13, 14) ===
+
+
+TimeCreated : 12/29/2026 3:47:36 PM
+Id          : 12
+Message     : Registry object added or deleted:
+              RuleName: T1060,RunKey
+              EventType: DeleteValue
+              UtcTime: 2026-12-29 13:47:36.019
+              ProcessGuid: {a0cab7ca-acfb-6b33-8404-000000002100}
+              ProcessId: 2476
+              Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              TargetObject: HKU\S-1-5-21-XXXXXXXXXX-XXXXXXXXXX-XXXXXXXXXX-1001\Software\Microsoft\Windows\CurrentVersio
+              n\Run\SOC-LAB-Notepad-Run
+              User: WIN11-LAB-01\LabUser
+
+TimeCreated : 12/29/2026 3:47:33 PM
+Id          : 13
+Message     : Registry value set:
+              RuleName: T1060,RunKey
+              EventType: SetValue
+              UtcTime: 2026-12-29 13:47:33.897
+              ProcessGuid: {a0cab7ca-acfb-6b33-8404-000000002100}
+              ProcessId: 2476
+              Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              TargetObject: HKU\S-1-5-21-XXXXXXXXXX-XXXXXXXXXX-XXXXXXXXXX-1001\Software\Microsoft\Windows\CurrentVersio
+              n\Run\SOC-LAB-Notepad-Run
+              Details: C:\Windows\System32\notepad.exe
+              User: WIN11-LAB-01\LabUser
+
+
+
+
+=== 3. HISTORICAL SERVICE INSTALLS (SYSTEM 7045 — LATEST 5) ===
+
+
+TimeCreated : 12/28/2026 3:41:32 PM
+Id          : 7045
+Message     : A service was installed in the system.
+              
+              Service Name:  Gaming Services
+              Service File Name:  "C:\Program 
+              Files\WindowsApps\Microsoft.GamingServices_39.120.8001.0_x64__8wekyb3d8bbwe\GamingServices.exe"
+              Service Type:  user mode service
+              Service Start Type:  auto start
+              Service Account:  LocalSystem
+
+TimeCreated : 12/28/2026 3:41:32 PM
+Id          : 7045
+Message     : A service was installed in the system.
+              
+              Service Name:  Gaming Services
+              Service File Name:  "C:\Program 
+              Files\WindowsApps\Microsoft.GamingServices_39.120.8001.0_x64__8wekyb3d8bbwe\GamingServicesNet.exe"
+              Service Type:  user mode service
+              Service Start Type:  auto start
+              Service Account:  NT AUTHORITY\LocalService
+
+TimeCreated : 12/27/2026 3:42:27 PM
+Id          : 7045
+Message     : A service was installed in the system.
+              
+              Service Name:  UDC Installer Service
+              Service File Name:  %SystemRoot%\System32\drivers\Lenovo\udc\Service\UDCInfInstaller.exe
+              Service Type:  user mode service
+              Service Start Type:  auto start
+              Service Account:  LocalSystem
+
+TimeCreated : 12/27/2026 3:20:29 PM
+Id          : 7045
+Message     : A service was installed in the system.
+              
+              Service Name:  AzureAttestService
+              Service File Name:  C:\WINDOWS\system32\svchost.exe -k AzureAttestService
+              Service Type:  user mode service
+              Service Start Type:  auto start
+              Service Account:  LocalSystem
+
+TimeCreated : 12/24/2026 1:17:14 PM
+Id          : 7045
+Message     : A service was installed in the system.
+              
+              Service Name:  Bitdefender Agent RedLine Service
+              Service File Name:  "C:\Program Files\Bitdefender Agent\redline\bdredline.exe"
+              Service Type:  user mode service
+              Service Start Type:  auto start
+              Service Account:  LocalSystem
+
+
+
+
+=== 4. SERVICE BINARY SIGNATURE CHECK (SAMPLE) ===
+
+
+Path   : C:\Program Files\WindowsApps\Microsoft.GamingServices_39.120.8001.0_x64__8wekyb3d8bbwe\GamingServices.exe
+Status : Valid
+Signer : CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US
+
+
+
+
+
+Path   : C:\Program Files\WindowsApps\Microsoft.GamingServices_39.120.8001.0_x64__8wekyb3d8bbwe\GamingServicesNet.exe
+Status : Valid
+Signer : CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US
+
+
+
+
+
+Path   : C:\WINDOWS\system32\svchost.exe
+Status : Valid
+Signer : CN=Microsoft Windows, O=Microsoft Corporation, L=Redmond, S=Washington, C=US
+
+
+
+
+
+Path   : C:\Program Files\Bitdefender Agent\redline\bdredline.exe
+Status : Valid
+Signer : CN=Bitdefender SRL, OU=DEVSUP CLINSTALLER, O=Bitdefender SRL, L=Bucuresti, C=RO
+
+
+
+
